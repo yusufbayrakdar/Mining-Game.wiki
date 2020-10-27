@@ -35,3 +35,21 @@
 ###### 1.2.2.1 The system shall have some admins who are responsible of reports.
 ###### 1.2.2.2 An admin shall evaluate the report that come from the users.
 ###### 1.2.2.3 An admin shall delete the racist or insultive contents that was reported by the users.
+### 2. Nonfunctional Requirements
+#### 2.1 Availability Requirements
+##### 2.1.1 The platform and the materials should be accessible at any time, from anywhere.
+#### 2.2 Portability Requirements
+##### 2.2.1 API
+###### 2.2.1.1 The API Application shall be deployable on a remote and manually configurable remote server.
+###### 2.2.1.1 The API Application should be deployed to Amazon EC2 or DigitalOcean remote server.
+#### 2.3 Performance Requirements
+##### 2.3.1 The system should respond to any request in 5 seconds at most.
+#### 2.4 Security Requirements
+##### 2.4.1 Encryption
+###### 2.4.1.1 The system should encrypt the traffic by using HTTPS.
+##### 2.4.2 Password
+###### 2.4.2.1 The system should force the users to pick at least six characters long password.
+#### 2.5 Privacy Requirements
+##### 2.5.1 The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms shall be respected and considered.
+#### 2.6 Standards
+##### 2.6.1 The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).
